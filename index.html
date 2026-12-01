@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lavcar: автосервис в Челябинске, диагностика и ремонт на Татьяничевой, 58/1</title>
+    <meta
+      name="description"
+      content="Lavcar: мультибрендовый автосервис в Челябинске. Компьютерная диагностика, ремонт двигателей, МКПП, ходовой, электроники, кузова. Рейтинг 4.7 в 2ГИС. Ежедневно с 09:00 до 18:00."
+    />
+    <meta name="theme-color" content="#121412" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoRepair",
+        "name": "Lavcar",
+        "telephone": ["+73512162822", "+79681132822"],
+        "email": "lav.car174@mail.ru",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "улица Татьяничевой, 58/1",
+          "addressLocality": "Челябинск",
+          "postalCode": "454080",
+          "addressCountry": "RU"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 55.141215, "longitude": 61.368252 },
+        "openingHours": "Mo-Su 09:00-18:00",
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "82" }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">К содержимому</a>
+
+    <!-- шапка -->
+    <header class="header">
+      <div class="wrap header__row">
+        <a class="logo" href="#top" aria-label="Lavcar, на главную">Lav<span>car</span></a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#about">О сервисе</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__right">
+          <a class="header__phone num" href="tel:+73512162822">8 (351) 216-28-22</a>
+          <a class="btn btn--primary btn--sm" href="#request">Записаться на сервис</a>
+        </div>
+
+        <button
+          class="burger"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Открыть меню"
+        >
+          <svg class="ico-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg class="ico-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mobile" id="mobile-menu">
+        <div class="wrap mobile__inner">
+          <a href="#services">Услуги</a>
+          <a href="#about">О сервисе</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#contacts">Контакты</a>
+          <a class="mobile__phone num" href="tel:+73512162822">8 (351) 216-28-22</a>
+          <a class="btn btn--primary" href="#request">Записаться на сервис</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <span id="top"></span>
+
+      <!-- первый экран -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap">
+          <div class="hero__card">
+            <div class="hero__main">
+              <h1 id="hero-title">Честная <em>диагностика</em></h1>
+              <p class="hero__lead">
+                Мультибрендовый сервис на Татьяничевой: находим причину неисправности, затем согласуем работы. Двигатель, МКПП, электроника, кузов.
+              </p>
+              <div class="hero__cta">
+                <a class="btn btn--primary" href="#request">Записаться на сервис</a>
+                <a class="btn btn--ghost" href="#services">Смотреть услуги</a>
+              </div>
+            </div>
+
+            <aside class="matrix" aria-label="Сводка о сервисе">
+              <div class="matrix__row">
+                <span class="matrix__label">Рейтинг в 2ГИС</span>
+                <div class="matrix__rating">
+                  <span class="matrix__score num">4.7<i>★</i></span>
+                  <span class="matrix__sub num">82 отзыва</span>
+                </div>
+              </div>
+              <div class="matrix__row">
+                <span class="matrix__label">Адрес</span>
+                <address class="matrix__value">
+                  Челябинск, улица Татьяничевой, 58/1
+                  <span class="matrix__note">Центральный район</span>
+                </address>
+              </div>
+              <div class="matrix__row">
+                <span class="matrix__label">Режим работы</span>
+                <p class="matrix__value num">
+                  Ежедневно 09:00-18:00
+                  <span class="matrix__note">Воскресенье по предварительному звонку</span>
+                </p>
+              </div>
+              <a
+                class="btn btn--primary btn--block"
+                href="https://yandex.ru/maps/?ll=61.368252%2C55.141215&z=16&pt=61.368252%2C55.141215,pm2rdm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Построить маршрут
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- услуги и цены -->
+      <section class="section" id="services" aria-labelledby="services-title">
+        <div class="wrap">
+          <div class="section__head reveal">
+            <h2 id="services-title">Направления и цены</h2>
+            <p>
+              Шестнадцать видов работ в одном месте: от компьютерной диагностики до кузова и стёкол. Точную стоимость называем по результатам осмотра.
+            </p>
+          </div>
+
+          <div class="menu">
+            <div class="menu__col">
+              <div class="menu__group reveal">
+                <h3>Диагностика и электрика</h3>
+                <ul>
+                  <li class="menu__item">
+                    <span class="menu__name">Компьютерная диагностика</span>
+                    <span class="menu__desc">Считывание ошибок, проверка датчиков и блоков управления</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Ремонт электронных систем</span>
+                    <span class="menu__desc">Поиск неисправностей в проводке, модулях и датчиках</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Стартеры и генераторы</span>
+                    <span class="menu__desc">Ремонт узлов, если авто не заводится или садится аккумулятор</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Климатические системы</span>
+                    <span class="menu__desc">Обслуживание кондиционера и климат-контроля</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="menu__group reveal">
+                <h3>Ходовая, руль и выхлоп</h3>
+                <ul>
+                  <li class="menu__item">
+                    <span class="menu__name">Ремонт ходовой части</span>
+                    <span class="menu__desc">Подвеска, рычаги, ступицы, стойки и амортизаторы</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Ремонт рулевых реек</span>
+                    <span class="menu__desc">Стук, люфт и тяжёлый руль</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Выхлопные системы</span>
+                    <span class="menu__desc">Ремонт глушителя, трубы и катализатора</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Шиномонтаж</span>
+                    <span class="menu__desc">Смена и балансировка колёс</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="menu__col">
+              <div class="menu__group reveal">
+                <h3>Двигатель и трансмиссия</h3>
+                <ul>
+                  <li class="menu__item">
+                    <span class="menu__name">Бензиновые двигатели</span>
+                    <span class="menu__desc">Ремонт и обслуживание, от мелких неисправностей до капитального ремонта</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Дизельные двигатели</span>
+                    <span class="menu__desc">Ремонт силовых агрегатов на дизельном топливе</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Гибридные автомобили</span>
+                    <span class="menu__desc">Ремонт машин с комбинированной силовой установкой</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Ремонт МКПП</span>
+                    <span class="menu__desc">Вибрация, шум, сложное включение передач</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Легковой автосервис</span>
+                    <span class="menu__desc">Регулярное обслуживание и текущий ремонт легковых авто</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="menu__group reveal">
+                <h3>Кузов, стёкла и детейлинг</h3>
+                <ul>
+                  <li class="menu__item">
+                    <span class="menu__name">Кузовной ремонт</span>
+                    <span class="menu__desc">Восстановление после повреждений и работа с геометрией</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Автостёкла</span>
+                    <span class="menu__desc">Установка и ремонт стёкол</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                  <li class="menu__item">
+                    <span class="menu__name">Детейлинг</span>
+                    <span class="menu__desc">Уход за кузовом и салоном</span>
+                    <span class="menu__price num">по запросу</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <p class="menu__note">
+            Стоимость зависит от марки и состояния автомобиля. Уточните её по телефону
+            <a class="num" href="tel:+79681132822">8 968 113-28-22</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- о сервисе -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="wrap">
+          <div class="about">
+            <div class="about__text reveal">
+              <h2 id="about-title">Подход и ключевые факты</h2>
+              <p>
+                Lavcar работает в Челябинске на улице Татьяничевой. Принимаем легковые автомобили разных марок: бензиновые, дизельные и гибридные.
+              </p>
+              <p>
+                Сначала диагностика и понятный перечень работ, потом ремонт. Если проблема редкая, подскажем, какой мастер ею займётся.
+              </p>
+            </div>
+
+            <div class="anchors reveal">
+              <div class="anchor">
+                <span class="anchor__num num">4.7<i>★</i></span>
+                <span class="anchor__label">Рейтинг сервиса в 2ГИС</span>
+              </div>
+              <div class="anchor">
+                <span class="anchor__num num">82</span>
+                <span class="anchor__label">Оценки клиентов в карточке 2ГИС</span>
+              </div>
+              <div class="anchor">
+                <span class="anchor__num num">7 дней</span>
+                <span class="anchor__label">Работаем с 09:00 до 18:00, воскресенье по звонку</span>
+              </div>
+              <div class="anchor">
+                <span class="anchor__num num">16</span>
+                <span class="anchor__label">Направлений ремонта: от двигателя до детейлинга</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flow" style="margin-top: 88px">
+            <div class="reveal">
+              <h2>Как проходит запись</h2>
+              <ol class="steps">
+                <li>
+                  <strong>Звонок или заявка</strong>
+                  <span>Опишите симптомы и марку автомобиля, мы подберём время.</span>
+                </li>
+                <li>
+                  <strong>Диагностика</strong>
+                  <span>Находим причину, а не лечим следствия.</span>
+                </li>
+                <li>
+                  <strong>Согласование работ</strong>
+                  <span>Называем перечень и стоимость, делаем только согласованное.</span>
+                </li>
+                <li>
+                  <strong>Ремонт и выдача</strong>
+                  <span>Возвращаем автомобиль и объясняем, что было сделано.</span>
+                </li>
+              </ol>
+            </div>
+
+            <div class="faq reveal">
+              <h2>Частые вопросы</h2>
+              <details>
+                <summary>Принимаете автомобили любых марок?</summary>
+                <p>Lavcar работает как мультибрендовый сервис. Если у вас редкая модель или нетипичная поломка, позвоните, и мы скажем, возьмёмся ли за неё.</p>
+              </details>
+              <details>
+                <summary>Можно приехать в воскресенье?</summary>
+                <p>Да, в воскресенье мы принимаем по предварительному звонку с 09:00 до 18:00.</p>
+              </details>
+              <details>
+                <summary>Работаете с дизельными и гибридными машинами?</summary>
+                <p>Да. В перечне услуг есть ремонт бензиновых, дизельных двигателей и гибридных автомобилей.</p>
+              </details>
+              <details>
+                <summary>Как узнать стоимость ремонта?</summary>
+                <p>Позвоните по телефону или оставьте заявку ниже. Точную цену называем после диагностики, до начала работ.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- отзывы -->
+      <section class="section" id="reviews" aria-labelledby="reviews-title">
+        <div class="wrap">
+          <div class="section__head reveal">
+            <h2 id="reviews-title">Отзывы клиентов</h2>
+            <p>Все оценки и тексты собраны в карточке сервиса в 2ГИС.</p>
+          </div>
+
+          <div class="rating reveal">
+            <div class="rating__score">
+              <span class="rating__big num">4.7<i>★</i></span>
+              <p class="rating__meta">
+                <strong class="num">82 оценки</strong>
+                Рейтинг Lavcar в 2ГИС
+              </p>
+            </div>
+            <a
+              class="btn btn--ghost"
+              href="https://2gis.ru/chelyabinsk/firm/70000001017201830/tab/reviews"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Смотреть отзывы в 2ГИС
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="pluses">
+            <article class="plus reveal">
+              <h3>Широкий профиль</h3>
+              <p>В карточке указано 16 рубрик: от шиномонтажа и стёкол до ремонта двигателей и МКПП.</p>
+            </article>
+            <article class="plus reveal">
+              <h3>Сложные случаи</h3>
+              <p>Электронные системы, гибриды, дизель и рулевые рейки входят в перечень работ сервиса.</p>
+            </article>
+            <article class="plus reveal">
+              <h3>Работаем без выходных</h3>
+              <p>Ежедневно с 09:00 до 18:00, воскресенье по предварительному звонку.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- контакты и карта -->
+      <section class="section" id="contacts" aria-labelledby="contacts-title">
+        <div class="wrap">
+          <div class="section__head reveal">
+            <h2 id="contacts-title">Контакты и карта</h2>
+            <p>Челябинск, улица Татьяничевой, 58/1. Позвоните или оставьте заявку, мы подберём время визита.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card reveal">
+              <h3>Телефоны и часы</h3>
+              <div class="card__phones">
+                <a class="num" href="tel:+73512162822">8 (351) 216-28-22</a>
+                <a class="num" href="tel:+79681132822">8 968 113-28-22</a>
+              </div>
+              <ul class="card__hours num">
+                <li>Пн-Сб <span>09:00-18:00</span></li>
+                <li>Вс <span>09:00-18:00</span></li>
+              </ul>
+              <p class="card__small">В воскресенье по предварительному звонку.</p>
+            </article>
+
+            <article class="card reveal">
+              <h3>Адрес и маршрут</h3>
+              <address class="card__addr">Челябинск, улица Татьяничевой, 58/1</address>
+              <p class="card__text">Центральный район, индекс <span class="num">454080</span>. Почта: <a href="mailto:lav.car174@mail.ru" style="color: var(--accent-hover)">lav.car174@mail.ru</a></p>
+              <a
+                class="btn btn--ghost btn--block"
+                href="https://yandex.ru/maps/?ll=61.368252%2C55.141215&z=16&pt=61.368252%2C55.141215,pm2rdm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Построить маршрут
+              </a>
+            </article>
+
+            <article class="card reveal" id="request">
+              <h3>Быстрая заявка</h3>
+              <form class="form" id="request-form" novalidate>
+                <div class="field">
+                  <label for="f-name">Имя</label>
+                  <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required />
+                  <span class="field__error" id="e-name">Укажите имя</span>
+                </div>
+                <div class="field">
+                  <label for="f-phone">Телефон</label>
+                  <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" required />
+                  <span class="field__error" id="e-phone">Укажите телефон, минимум 10 цифр</span>
+                </div>
+                <div class="field">
+                  <label for="f-car">Автомобиль и проблема</label>
+                  <textarea id="f-car" name="car" rows="3" placeholder="Марка, модель, что происходит"></textarea>
+                </div>
+                <button class="btn btn--primary btn--block" type="submit">Записаться на сервис</button>
+                <p class="form__hint">Заявка откроется в вашей почтовой программе.</p>
+              </form>
+            </article>
+          </div>
+
+          <div class="map reveal">
+            <iframe
+              title="Карта: Lavcar, улица Татьяничевой, 58/1, Челябинск"
+              src="https://yandex.ru/map-widget/v1/?ll=61.368252%2C55.141215&z=16&pt=61.368252%2C55.141215,pm2rdm"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <div class="map__link">
+              <span>Челябинск, улица Татьяничевой, 58/1</span>
+              <a href="https://yandex.ru/maps/?ll=61.368252%2C55.141215&z=16&pt=61.368252%2C55.141215,pm2rdm" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- подвал -->
+    <footer class="footer">
+      <div class="wrap footer__grid">
+        <div>
+          <a class="logo" href="#top" aria-label="Lavcar, наверх">Lav<span>car</span></a>
+          <p>Мультибрендовый автосервис в Челябинске: диагностика, двигатель, МКПП, ходовая, электроника, кузов и стёкла.</p>
+        </div>
+
+        <div>
+          <h3>Разделы</h3>
+          <ul>
+            <li><a href="#services">Направления и цены</a></li>
+            <li><a href="#about">О сервисе</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h3>Контакты</h3>
+          <ul>
+            <li><a class="num" href="tel:+73512162822">8 (351) 216-28-22</a></li>
+            <li><a class="num" href="tel:+79681132822">8 968 113-28-22</a></li>
+            <li><a href="mailto:lav.car174@mail.ru">lav.car174@mail.ru</a></li>
+            <li>Челябинск, улица Татьяничевой, 58/1</li>
+            <li class="num">Ежедневно 09:00-18:00, воскресенье по звонку</li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap footer__bottom">Lavcar, автосервис, Челябинск</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
